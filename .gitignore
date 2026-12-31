@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Intermediate OCR / scratch artifacts
+raw_ocr/
+*.jsonl
+*.tmp
+__pycache__/
+*.pyc
