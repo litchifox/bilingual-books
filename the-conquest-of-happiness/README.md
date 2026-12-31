@@ -11,6 +11,10 @@
 - **Markdown 完整合集**：[The-Conquest-of-Happiness-Bilingual.md](./The-Conquest-of-Happiness-Bilingual.md)
 - **AsciiDoc 完整合集（单文件）**：[The-Conquest-of-Happiness-Bilingual.adoc](./The-Conquest-of-Happiness-Bilingual.adoc)
 - **AsciiDoc 模块化主文件（`include::` 组织）**：[book.adoc](./book.adoc)（引用 [chapters_adoc/](./chapters_adoc) 分章文件）
+- **阅读器交付包（`dist/`）**：
+  - **结构化 JSON（iOS / SwiftUI `Codable`）**：[dist/book.json](./dist/book.json)
+  - **预编译单文件 HTML（支持双语/纯英/纯中与主题切换）**：[dist/The-Conquest-of-Happiness-Bilingual.html](./dist/The-Conquest-of-Happiness-Bilingual.html)
+  - **标准 EPUB 3 电子书**：[dist/The-Conquest-of-Happiness-Bilingual.epub](./dist/The-Conquest-of-Happiness-Bilingual.epub)
 - **翻译规范与术语表**：[TRANSLATION_BIBLE.md](./TRANSLATION_BIBLE.md)
 - **原版扫描 PDF**：[source/2015.222834.The-Conquest.pdf](./source/2015.222834.The-Conquest.pdf)
 
@@ -50,6 +54,8 @@
 - `The-Conquest-of-Happiness-Bilingual.md`：全书单文件完整中英对照 Markdown 版（含目录、编章标题与全局唯一脚注）
 - `The-Conquest-of-Happiness-Bilingual.adoc`：全书单文件完整中英对照 AsciiDoc 版（`:doctype: book`，原生 `[verse]` 诗体块与 `footnote:` 内联脚注）
 - `book.adoc`：AsciiDoc 模块化主控文件，通过 `include::` 组装 `chapters_adoc/` 下全部分章
+- `dist/`：面向移动阅读器的预编译交付资产（`book.json`、单文件 `.html`、标准 `.epub`）
+- `scripts/`：阅读器资产构建脚本（`build_reader_assets.py`）
 - `chapters_bilingual/`：按章节拆分的中英文对照 Markdown 文件（`00`–`17`）
 - `chapters_adoc/`：按章节拆分的中英文对照 AsciiDoc 文件（`00`–`17`）
 - `chapters_en/`：OCR 提取并分章清洗后的英文底稿（含原书页码定位标记）
